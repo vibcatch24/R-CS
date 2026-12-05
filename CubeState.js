@@ -1,5 +1,4 @@
 // CubeState.js ref 1.2
-import console from 'node:console'
 import * as CubeDefs from './cubeConstants.js'
 
 const DEBUG = CubeDefs.DEBUG_STATE
