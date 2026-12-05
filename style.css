@@ -394,7 +394,7 @@ h1.title-header:hover {
 }
 
 #symmetry-value {
-	display: inline-block;
+	display: inline-flex;
 	width: 128px;
 }
 
