@@ -284,14 +284,44 @@ h1.title-header:hover {
 	color: #00aaff;
 }
 
+/* В общий список нажатия (около строки 256) добавьте #solve-trm-button:active: */
 #catch24-button:not(:disabled):active,
 .hotzone-button:active,
 #apply-catch24-button:active,
+#solve-trm-button:active,
 #batch-run-button:active,
 #color-palette button:active,
 #controls button#backspace-button:active {
 	box-shadow: inset 2px 2px 5px rgba(0, 0, 0, 0.4);
 	transform: translateY(1px);
+}
+
+/* Стили кнопки Solve (в один размер с Copy и Batch, временный цвет Cyan) */
+#solve-trm-button {
+	width: 75px;
+	padding: 7px 10px;
+	border-radius: 15px;
+	border: 1px solid #555;
+	background-color: #00bcd4;
+	color: #000000;
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+	font-size: 1em;
+	font-weight: 500;
+	cursor: pointer;
+	transition:
+		background-color 0.2s,
+		border-color 0.2s,
+		filter 0.2s;
+}
+
+#solve-trm-button:hover {
+	filter: brightness(1.15);
+	border-color: #777;
+}
+
+#solve-trm-button:disabled {
+	opacity: 0.6;
+	cursor: wait;
 }
 
 #batch-run-button {
@@ -364,7 +394,7 @@ h1.title-header:hover {
 }
 
 #symmetry-value {
-	width: 90px;
+	width: 128px;
 }
 
 #metrics-value {
@@ -372,12 +402,13 @@ h1.title-header:hover {
 }
 
 .batch-status-text {
+	width: 400px;
+	box-sizing: border-box;
 	font-size: 0.85em;
 	color: #4caf50;
 	font-family: "Menlo", "Consolas", monospace;
-	text-align: right;
-	width: 100%;
-	margin-top: 6px;
+	text-align: left;
+	white-space: nowrap;
 }
 
 .batch-download-link {
